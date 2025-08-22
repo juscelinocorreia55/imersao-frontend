@@ -28,13 +28,13 @@ body {
   height: 150px;                    /* Altura da foto */
   object-fit: cover;                /* Mantém a proporção da foto sem distorcer */
   border-radius: 50%;               /* Transforma a foto em um círculo */
-  border: 3px solid #2b6cb0;        /* Borda azul ao redor da foto */
+  border: 3px solid #b02b2b;        /* Borda azul ao redor da foto */
 }
 
 /* Nome principal (H1) */
 .header h1 {
   margin: 15px 0 5px;               /* Espaço em cima (15px), embaixo (5px) */
-  color: #2b6cb0;                   /* Cor azul do título */
+  color: #98aec5;                   /* Cor azul do título */
 }
 
 /* Informações do cabeçalho (idade, cidade, contato) */
@@ -69,4 +69,25 @@ ul li::before {
   content: "• ";                    /* Insere uma bolinha manualmente antes de cada item */
   color: #2b6cb0;                   /* Define a cor da bolinha (azul) */
   font-weight: bold;                /* Deixa a bolinha mais grossa/forte */
+}
+
+#bnt-print {
+  background-color: #2b6cb0;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor:pointer;
+font-size: 16px;
+border-radius: 5px;
+}
+
+#bnt-print:hover {
+  background-color: #2b6cb0;
+}
+
+
+
+.button{
+  display: flex;
+  justify-content: right;
 }
